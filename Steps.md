@@ -69,7 +69,7 @@ Here the list of available Step classes:
 
 * Import Steps (Described in More Feed files paragraph)
 
-* [Shell Command Step](https://github.com/hellgate75/go-deploy/wiki/StepsShellCoomand)
+* [Shell Command Step](https://github.com/hellgate75/go-deploy/wiki/StepsShellCommand)
 
 * [Transfer Command Step](https://github.com/hellgate75/go-deploy/wiki/StepsTransferCommand)
 
