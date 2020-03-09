@@ -2,7 +2,7 @@
 
 #Go! Deploy
 
-## Folder Structure
+## Project Folder Structure
 
 Following folder structure:
 
