@@ -7,7 +7,7 @@
 Following available plugin categories:
 * Client Module Plugins - Implements Custom Client Components for deploying step's sctions on the target server (or unit)
 * Deploy Command Module Plugins - Implements Custom Commands used in feeds and/or feed fragments
-* Client Commands Module Plugins - Implements features for required  provided or custom plugin, initially used only for Go! TCP Client, in furture generalized to any custom plugin.
+* Client Commands Module Plugins - Implements features for required  provided or custom plugin, used and managed by any of the Client components.
 
 
 ## Plugins
