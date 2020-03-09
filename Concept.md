@@ -2,6 +2,8 @@
 
 #Go! Deploy
 
+**The Concept Section**
+
 ## Origin of the Idea
 
 Few time ago I was trying to install Ansible product on a Windows Home desktop machine, and I saw a lot of problems, because for instance in Windows machines Ansible and other delivery tool-sets require Python or other base frameworks to be operate normally. In that machine I was not able to install Ansible, because of compiler issues. Then, at that time, I realized that most used delivery products are strong, robust, and even well documented, however they are very heavy in terms of installed and loaded libraries, resources used (RAM memory, disk space, network traffic, etc..., and usually they do not implement multi-threading paradigm for processing multiple hosts commands together and speed up execution time). In the remote case you want to downgrade your product version, in order to load less components, or if you want to extend some custom commands more useful for your business, or you want to create new custom capabilities or custom client for new connection protocols, all that is _a pain in the ass_ (sorry for the **colorful sentence**, however there is not other way to describe the complexity of the problem) and sometimes it's even impossible to realize.

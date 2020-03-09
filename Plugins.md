@@ -2,6 +2,9 @@
 
 #Go! Deploy
 
+**Plugins Development Section**
+
+
 ## Plugins Development
 
 Following available plugin categories:
@@ -10,10 +13,12 @@ Following available plugin categories:
 * Client Commands Module Plugins - Implements features for required  provided or custom Client Commands plugins injection, used and managed by any of the Client components.
 
 
+
 ## Plugins
 
 In linux system it's possible to write new features using the current client ones or developing new features. It refers to a Go-Language Build-In technology.
 Please read following documntation: [Go Language Plugin Package](https://golang.org/pkg/plugin/)
+
 
 
 ## Client Module Plugins
@@ -34,6 +39,7 @@ Buil-in clients:
 * Go! TLS/TCP Client Protocol
 
 
+
 ## Deploy Command Module Plugins
 
 In order to develop a deploy command module plugin please follow provided instructions:
@@ -46,10 +52,12 @@ An example of this kind of plugin is available in following repositories:
 * [Go-Deploy Client Modules](https://github.com/hellgate75/go-deploy-clients)
 
 
+
 ## Client Command Module Plugins
 
 Please refer to instructions for available clients:
 * [Go! TLS/TCP Client](https://githib.com/hellgate75/go-tcp-client)
+
 
 
 ## Enable plugins injection
