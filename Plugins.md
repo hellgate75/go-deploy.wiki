@@ -29,7 +29,7 @@ Plugin(s) have own interfaces, available in plug-in operations, as follow:
 
 For client(s) plugins (definition of custom clients), you can :
 * Develop Proxy Function interface as described and with same name of function [proxy.getModules()](https://github.com/hellgate75/go-deploy/blob/master/modules/proxy/proxy.go)
-* Develp Client Wrapper as described in the interface [ConnectionHandler](/net/generic/interfaces.go)
+* Develop Client Wrapper as described in the interface [ConnectionHandler](https://github.com/hellgate75/go-deploy/blob/master/net/generic/interfaces.go)
 
 An example of this kind of plugin is available in following repositories:
 * [Go! Deploy Client Modules](https://githib.com/hellgate75/go-deploy-clients)
@@ -46,7 +46,7 @@ In order to develop a deploy command module plugin please follow provided instru
 
 Plugin(s) have own interfaces, available in plug-in operations, as follow:
 * Develop Proxy Function interface [GetModulesMap](https://github.com/hellgate75/go-deploy-modules/blob/master/modules/stub.go)
-* Develop a Discovery Function and allocating a map of string (unique plugin name) and [ProxyStub](/modules/meta/meta.go) that contains the discovery function, providing the command [Converter](/modules/meta/meta.go) component. Converter interface is used to parse the code from the [Feed](/types/generic.config.go) file and provifing a runnable element implementing [StepRunnable](/types/threadas/pool) interface, filled with parsed data.
+* Develop a Discovery Function and allocating a map of string (unique plugin name) and [ProxyStub](https://github.com/hellgate75/go-deploy/blob/master/modules/meta/meta.go) that contains the discovery function, providing the command [Converter](https://github.com/hellgate75/go-deploy/blob/master/modules/meta/meta.go) component. Converter interface is used to parse the code from the [Feed](https://github.com/hellgate75/go-deploy/blob/master/types/generic.config.go) file and provifing a runnable element implementing [StepRunnable](https://github.com/hellgate75/go-deploy/blob/master/types/threadas/pool) interface, filled with parsed data.
 
 An example of this kind of plugin is available in following repositories:
 * [Go-Deploy Client Modules](https://github.com/hellgate75/go-deploy-clients)
