@@ -34,10 +34,10 @@ Use of iterator value is not limited in the file input or output position.
 
 Another useful case is :
 ```
-- name: My Shell Comand, iterating for a list of input items
+- name: My Tranfer Command of and entire folder and subfolders, changing top folder name
   copy:
     source: /temp/my-app-log-config-dir
-    destination: ~/log/{{ item }}/config/log-config-{{ MyVarName1 }}-{{ MyVarName2 }}-{{ item }}-dir
+    destination: ~/log/{{ MyVarName1 }}/config/log-config-{{ MyVarName1 }}-{{ MyVarName2 }}-dir
 	createIfMissing: false #useful in presence of folders, it creates subfolders, and on goals of this sample
 	perm: 0660
 	withVars:
@@ -45,7 +45,10 @@ Another useful case is :
 	- MyVarName2
 ```
 
-In this case differently creation of the folder will automatically means the copy of the entire content of the same souirce folder.
+In this case differently creation of the folder will automatically means the copy of the entire content of the same source folder in a custom position.
+
+No memory limit or tranfer traffic is affected by the command in a DMZ or dedicated / same network or subnet or datacenter or single zone.
+In any other case we kindly require to examinate traffic limitations between nodes in nearby networks.
 
 
 ## Use cases
