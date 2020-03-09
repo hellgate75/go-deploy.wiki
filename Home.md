@@ -25,7 +25,7 @@ Following list of topics.
 ## List Of Topics
 
 * [The Concept](https://github.com/hellgate75/go-deploy/wiki/Concept)
-* [Peoject Folder Structure](https://github.com/hellgate75/go-deploy/wiki/Folders)
+* [Project Folder Structure](https://github.com/hellgate75/go-deploy/wiki/Folders)
 * [Plugins Development](https://github.com/hellgate75/go-deploy/wiki/Plugins)
 * [Feeds Structure](https://github.com/hellgate75/go-deploy/wiki/Feeds)
 * [Steps Structure](https://github.com/hellgate75/go-deploy/wiki/Steps)
