@@ -14,6 +14,8 @@ Following folder structure:
         - deploy-envs.yaml|json|xml (user defined)
         - deploy-net.yaml|json|xml
         - deploy-net-{env}.yaml|json|xml
+        - deploy-plugins.yaml|json|xml
+        - deploy-plugins-{env}.yaml|json|xml
         - deploy-type.yaml|json|xml
         - deploy-type-{env}.yaml|json|xml
         - hosts.yaml|json|xml (user defined)
@@ -39,6 +41,7 @@ Here reference structures:
 * Deploy Config (`deploy-config.yaml|json|xml`) Destination Structure is [DeployConfig](https://github.com/hellgate75/go-deploy/blob/master/types/module/config.go)
 * Net Protocol Type (`deploy-net.yaml|json|xml`) Destination Structure is [NetProtocolType ](https://github.com/hellgate75/go-deploy/blob/master/types/module/config.go)
 * Deploy Type Destination (`deploy-type.yaml|json|xml`) Structure is [DeployType](https://github.com/hellgate75/go-deploy/blob/master/types/module/config.go)
+* Deploy Plugins Type Destination (`deploy-plugins.yaml|json|xml`) Structure is [PluginsConfig](https://github.com/hellgate75/go-deploy/blob/master/types/module/config.go)
 * Host Groups (`hosts.yaml|json|xml`) Destination Structure is [HostGroupsConfig](https://github.com/hellgate75/go-deploy/blob/master/types/defaults/defaults.go)
 * Variables (`vars.yaml|json|xml`) Destination Structure is [Vars](https://github.com/hellgate75/go-deploy/blob/master/types/defaults/defaults.go)
 * Environments (`deploy-envs.yaml|json|xml`) Destination Structure is [Environments](https://github.com/hellgate75/go-deploy/blob/master/types/defaults/defaults.go)
