@@ -63,9 +63,9 @@ can be collected in libraries (the Feed component)
 
 ## Guide to available Step types
 
-* Include Steps (Describe in Step Fragment files paragraph)
+* Include Steps (Described in Step Fragment files paragraph)
 
-* Import Steps (Describe in More Feed files paragraph)
+* Import Steps (Described in More Feed files paragraph)
 
 * Shell Step [article is work in progress]
 
