@@ -47,3 +47,10 @@ Here reference structures:
 * Host Groups (`hosts.yaml|json|xml`) Destination Structure is [HostGroupsConfig](https://github.com/hellgate75/go-deploy/blob/master/types/defaults/defaults.go)
 * Variables (`vars.yaml|json|xml`) Destination Structure is [Vars](https://github.com/hellgate75/go-deploy/blob/master/types/defaults/defaults.go)
 * Environments (`deploy-envs.yaml|json|xml`) Destination Structure is [Environments](https://github.com/hellgate75/go-deploy/blob/master/types/defaults/defaults.go)
+
+
+
+## Navigate the site
+
+
+Come back to the [Home Page](https://github.com/hellgate75/go-deploy/wiki/Home)

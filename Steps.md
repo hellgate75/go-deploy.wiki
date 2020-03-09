@@ -7,7 +7,7 @@
 
 ## Steps
 
-[Feed](https://github.com/hellgate75/go-deploy/blob/master/types/module/config.go) is an operational unit that will be applied with a gneeric client to given hosts.
+[Step](https://github.com/hellgate75/go-deploy/blob/master/types/module/config.go) is an operational unit that will be applied with a gneeric client to given hosts.
 
 The Step may contains executable units fragment list known as [steps fragment](https://github.com/hellgate75/go-deploy/blob/master/types/module/config.go) and multiple [feeds](https://github.com/hellgate75/go-deploy/blob/master/types/generic/config.go) is like a worksheet that contains other steps, more imported steps ([fragment steps files->OptionSet](https://github.com/hellgate75/go-deploy/blob/master/types/generic/config.go))
 
@@ -22,9 +22,9 @@ group: default
 steps:
 - name: Include expands and execute more Steps here
   include:
-    - strps/sub-steps1.yaml
-    - strps/sub-steps2.json
-    - strps/sub-steps3.xml
+  - strps/sub-steps1.yaml
+  - strps/sub-steps2.json
+  - strps/sub-steps3.xml
 ```
 
 
@@ -39,9 +39,9 @@ group: default
 steps:
 - name: Import and execute more Feeds here
   import:
-    - feeds/sub-feed1.yaml
-    - feeds/sub-feed2.json
-    - feeds/sub-feed3.xml
+  - feeds/sub-feed1.yaml
+  - feeds/sub-feed2.json
+  - feeds/sub-feed3.xml
 ```
 ## How does the Feed hierarchy works?
 
@@ -63,12 +63,21 @@ can be collected in libraries (the Feed component)
 
 ## Guide to available Step types
 
+Here the list of available Step classes:
+
 * Include Steps (Described in Step Fragment files paragraph)
 
 * Import Steps (Described in More Feed files paragraph)
 
-* Shell Step [article is work in progress]
+* [Shell Command Step](https://github.com/hellgate75/go-deploy/wiki/StepsShellCoomand)
 
-* Tranfer Step [article is work in progress]
+* [Transfer Command Step](https://github.com/hellgate75/go-deploy/wiki/StepsTransferCommand)
 
-* Service Step [article is work in progress]
+* [Service Command Step](https://github.com/hellgate75/go-deploy/wiki/StepsServiceCommand)
+
+
+
+## Navigate the site
+
+
+Come back to the [Home Page](https://github.com/hellgate75/go-deploy/wiki/Home)

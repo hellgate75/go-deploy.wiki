@@ -39,3 +39,11 @@ We take the responsibility, in the case you embrace the Community Idea, to promo
 Final architecture will look like as shown in following image:
 
 ![Go! Deploy Continuous Delivery Design](https://github.com/hellgate75/go-deploy/raw/master/images/go-deploy-continuous-delivery-design.png)
+
+
+
+## Navigate the site
+
+
+Come back to the [Home Page](https://github.com/hellgate75/go-deploy/wiki/Home)
+

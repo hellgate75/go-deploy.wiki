@@ -63,3 +63,10 @@ Please refer to instructions for available clients:
 ## Enable plugins injection
 
 You can configure plugin(s) availability, file extension and base folder via command line start-up command or configuration file for any of the available plugin engines/proxies.
+
+
+
+## Navigate the site
+
+
+Come back to the [Home Page](https://github.com/hellgate75/go-deploy/wiki/Home)

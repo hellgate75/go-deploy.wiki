@@ -21,3 +21,10 @@ See below image for details:
 
 ![Go! Deploy Feed Structure](https://github.com/hellgate75/go-deploy/raw/master/images/feed-structure.png)
 
+
+
+## Navigate the site
+
+
+Come back to the [Home Page](https://github.com/hellgate75/go-deploy/wiki/Home)
+s
