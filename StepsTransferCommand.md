@@ -15,8 +15,8 @@ Here command syntax sample:
 ```
 - name: My Tranfer Command of a single file, changing name
   copy:
-    source: /temp/my-app-log-config.xml"
-    destination: ~/log/{{ item }}/config/log-config-{{ MyVarName1 }}-{{ MyVarName2 }}-{{ item }}.xml"
+    source: /temp/my-app-log-config.xml
+    destination: ~/log/{{ item }}/config/log-config-{{ MyVarName1 }}-{{ MyVarName2 }}-{{ item }}.xml
 	createIfMissing: false #useful only in presence of folders, it creates subfolders
 	perm: 0660
 	withVars:
@@ -36,8 +36,8 @@ Another useful case is :
 ```
 - name: My Shell Comand, iterating for a list of input items
   copy:
-    source: /temp/my-app-log-config-dir"
-    destination: ~/log/{{ item }}/config/log-config-{{ MyVarName1 }}-{{ MyVarName2 }}-{{ item }}-dir"
+    source: /temp/my-app-log-config-dir
+    destination: ~/log/{{ item }}/config/log-config-{{ MyVarName1 }}-{{ MyVarName2 }}-{{ item }}-dir
 	createIfMissing: false #useful in presence of folders, it creates subfolders, and on goals of this sample
 	perm: 0660
 	withVars:
