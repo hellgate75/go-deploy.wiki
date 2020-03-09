@@ -5,7 +5,7 @@
 **Service Command Structure Section**
 
 
-## Shell Step
+## Service Command Step
 
 State command allows to execute state change of services, based on the host O/S shell language and service manager implementation.
 

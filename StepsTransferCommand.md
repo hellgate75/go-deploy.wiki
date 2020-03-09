@@ -5,7 +5,7 @@
 **Tranfer Command Structure Section**
 
 
-## Shell Step
+## Tranfer Command Step
 
 Tranfer command allows to execute remote file trasfer, of a file or entire folder recursively, eventually defining 
 the file file/folder permissions on the O/S disk position.

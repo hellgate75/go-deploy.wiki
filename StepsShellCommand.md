@@ -5,7 +5,7 @@
 **Shell Command Structure Section**
 
 
-## Shell Step
+## Shell Command Step
 
 Shell command allows to execute remote shell commands, based on specific request on target OS default user shell.
 
